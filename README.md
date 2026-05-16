@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>B.Tech AI & ML Student | Python Developer | Machine Learning Enthusiast</b><br>
-  Dr. Akhilesh Das Gupta Institute of Technology & Management, New Delhi &nbsp;|&nbsp; CGPA: 8.36
+  Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi &nbsp;|&nbsp; CGPA: 8.36
 </p>
 
 <p align="center">
@@ -60,14 +60,14 @@
 > Full-stack ML web application for predicting house prices  
 > Linear Regression model with Flask backend and responsive HTML/CSS frontend
 
+
+
+<!-- <p align="center">
 ---
-
 ## 📊 GitHub Stats
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=yadavkushal01&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yadavkushal01&layout=compact&theme=tokyonight&hide_border=true" width="40%" />
-</p>
+</p> -->
 
 ---
 
