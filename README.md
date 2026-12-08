@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 3rd year B.Tech student specializing in **Artificial Intelligence & Machine Learning**
+- 🎓 4th year B.Tech student specializing in **Artificial Intelligence & Machine Learning**
 - 🏆 Selected for **Infosys HackWithInfy PPI** – Digital Specialist Engineer (DSE) role
 - 💼 Former **ML Intern @ Edunet Foundation** – built and deployed a real-time AI web app
 - 📄 **Research paper submitted** to MRCN-2025, Kurukshetra University
