@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>B.Tech AI & ML Student | Python Developer | Machine Learning Enthusiast</b><br>
-  Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi &nbsp;|&nbsp; CGPA: 8.36
+  Dr. Akhilesh Das Gupta Institute of Professional Studies, New Delhi &nbsp;|&nbsp; CGPA: 8.59
 </p>
 
 <p align="center">
