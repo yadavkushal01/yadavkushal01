@@ -75,7 +75,7 @@
 
 - 🥇 **HackWithInfy Qualifier** – Infosys national-level coding hackathon (DSE Track)
 - 📝 **Published Researcher** – Paper submitted to MRCN-2025 International Conference
-- 🎓 **CGPA: 8.36 / 10** – Consistent academic performer
+- 🎓 **CGPA: 8.59 / 10** – Consistent academic performer
 
 ---
 
